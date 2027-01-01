@@ -45,3 +45,9 @@
 - [术语表](docs/glossary.md)：教学、系统与赛务术语的统一叫法
 
 各文档末尾都有“待评审问题”表，评审意见请在对应问题下回复，或新建 Issue 标注编号（Q-P / Q-A / Q-T / Q-E）。
+
+### 调研与设计（与作品无直接关系）
+
+- [LearnHarness 项目分析](docs/research/learnharness-analysis.md)：外部开源学习 Agent 的项目结构、核心模块、工程思想与可复用设计
+- [学径：中文学习 Harness 设计方案](docs/research/xuejing-design.md)：面向中文场景的改造方案、保留/调整/新增能力、改进点、约束与优先级
+- [学径：接口与数据契约](docs/research/xuejing-contracts.md)：配置、错误、Provider、事件、教学领域、导入检索、插件与评测契约
